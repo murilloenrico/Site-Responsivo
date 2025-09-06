@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    height: 40px;
+    background-color: #333;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.cabecalho a {
+    color: white;
+    text-decoration: none;
+}
+
+.bemvindo {
+    padding: 30px 0 0 30px;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.conteudo, .conteudo2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 172px 0;
+    padding: 0 20px;
+    max-width: 1000px; /* limite maximo para desktops */
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+}
+
+.conteudo img, .conteudo2 img {
+    max-width: 100%;
+    height: auto;
+    padding: 0 20px;
+}
+
+.conteudo h6, .conteudo2 h6 {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    font-size: 15px;
+}
+
+.conteudo a img, .conteudo2 a img {
+    max-width: 100%;
+    height: auto;
+    padding: 20px 0;
+    display: block;
+    margin: 0 auto;
+}
+
+.conteudo h2, .conteudo2 h2 {
+    text-align: center;
+}
+
+.conteudo li, .conteudo2 li {
+    display: flex;
+    text-align: center;
+}
+
+.rodape {
+    text-align: center;
+    height: 40px;
+    background-color: #333;
+    color: white;
+    padding-top: 20px;
+    box-sizing: border-box;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+    .cabecalho {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+    h2 {
+        display: none;
+    }
+    .conteudo, .conteudo2 {
+        flex-direction: column;
+        margin: 50px 10px;
+        padding: 0 10px;
+        width: auto;
+    }
+    .conteudo img, .conteudo2 img {
+        padding: 0;
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 460px) {
+    .cabecalho {
+        padding: 10px 5px;
+    }
+    .conteudo, .conteudo2 {
+        margin: 30px 5px;
+        padding: 0 5px;
+    }
+}
+
+@media (max-width: 375px) {
+    .cabecalho {
+        padding: 10px 5px;
+    }
+    .conteudo, .conteudo2 {
+        margin: 20px 5px;
+        padding: 0 5px;
+    }
+}
